@@ -26,4 +26,15 @@ Replace `{{PROJECT}}`, `{{STACK}}`, and `{{SCOPE}}` in the generated text with
 the project name, technology stack, and required behavior, then paste the
 completed formula into your coding agent.
 
+## Why this formula wins
+
+- Numbered rules make strict typing, boundary validation, typed errors, and
+  test coverage concrete and checkable.
+- Non-negotiable build, lint, and test gates require a clean strict build,
+  zero lint warnings, and all tests passing without weakening the gates.
+- A verification checklist requires exact commands, exit codes, and output tails
+  as proof; any failure or edit triggers a full rerun before claiming "shipped."
+- `{{PROJECT}}`, `{{STACK}}`, and `{{SCOPE}}` keep the formula reusable across
+  projects while making the target, tools, and required behavior explicit.
+
 Licensed under MIT; see [LICENSE](LICENSE).
